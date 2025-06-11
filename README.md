@@ -15,7 +15,7 @@ Below is the comparison of the FCD with other popular STIX reconstruction alorit
 - [nn](nn/) includes [training](nn/train/) and [testing](nn/test/) of the FCD.
 - [metrics](metrics/), [data](data/), and [utils](utils/) include relevant utility functions of the project.
 
-**[Pretrained model](https://huggingface.co/mervess/FCD-Solar) of the FCD and a [demo](https://huggingface.co/spaces/mervess/FCD-Solar-Demo) of the model is available on HuggingFace.**
+**[Pretrained model](https://huggingface.co/mervess/FCD-Solar) of the FCD and a [demo](https://huggingface.co/spaces/mervess/FCD-Solar-Demo) of the model are available on HuggingFace.**
 
 # Data
 
