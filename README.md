@@ -31,7 +31,9 @@ Below is the comparison of the FCD with other popular STIX reconstruction alorit
   author    = {Selcuk-Simsek, Merve and Massa, Paolo and Xiao, Hualin and Krucker, S{\"a}m and Csillaghy, Andr{\'e}},
   title     = {Fourier convolutional decoder: reconstructing solar flare images via deep learning},
   journal   = {Neural Computing and Applications},
+  pages     = {1--32},
   year      = {2025},
+  publisher = {Springer}
   doi       = {10.1007/s00521-025-11283-6},
   url       = {https://doi.org/10.1007/s00521-025-11283-6}
 }
